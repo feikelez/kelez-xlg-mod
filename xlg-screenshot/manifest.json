@@ -1,0 +1,9 @@
+{
+    "Name": "xlg-screenshot",
+    "Author":"kelez",
+    "Version": "1.0.0",
+    "Description": "A Stardew Valley mod for screenshot functionality.",
+    "UniqueID": "kelez-xlg-screenshot",
+    "EntryDll": "xlg-screenshot.dll",
+    "MinimumApiVersion": "4.0.0"
+}

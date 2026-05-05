@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//e/my-code/xinglugu/kelez-xmod/**)",
+      "Bash(dotnet build *)"
+    ]
+  }
+}
